@@ -8,3 +8,6 @@ _Design Questions:_
 - Is the path interesting to follow?
 - How do you feel when the eyes are silently looking at you?
 - What are your instincts when playing this game?
+
+# Design Journal 
+
